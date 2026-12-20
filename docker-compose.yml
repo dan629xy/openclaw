@@ -16,6 +16,7 @@ services:
       - ${OPENCLAW_WORKSPACE_DIR}:/home/node/.openclaw/workspace
       - ${OPENCLAW_WORKSPACE_DIR_FEISHU_A:-./vol-feishu-group-a}:/home/node/.openclaw/workspace-feishu-group-a
       - ${OPENCLAW_WORKSPACE_DIR_FEISHU_B:-./vol-feishu-group-b}:/home/node/.openclaw/workspace-feishu-group-b
+      - ${OPENCLAW_WORKSPACE_DIR_AGENTSPACE:-./vol-agentspace}:/home/node/.openclaw/workspace-agentspace
       - ${OPENCLAW_OB_WORK_REVIEW}:/home/node/obsidian-kb/work-review:ro
       - ${OPENCLAW_OB_HUAWEI}:/home/node/obsidian-kb/huawei:ro
       - ${OPENCLAW_OB_HUARUN}:/home/node/obsidian-kb/huarun:ro
@@ -80,6 +81,7 @@ services:
       - ${OPENCLAW_WORKSPACE_DIR}:/home/node/.openclaw/workspace
       - ${OPENCLAW_WORKSPACE_DIR_FEISHU_A:-./vol-feishu-group-a}:/home/node/.openclaw/workspace-feishu-group-a
       - ${OPENCLAW_WORKSPACE_DIR_FEISHU_B:-./vol-feishu-group-b}:/home/node/.openclaw/workspace-feishu-group-b
+      - ${OPENCLAW_WORKSPACE_DIR_AGENTSPACE:-./vol-agentspace}:/home/node/.openclaw/workspace-agentspace
       - ${OPENCLAW_OB_WORK_REVIEW}:/home/node/obsidian-kb/work-review:ro
       - ${OPENCLAW_OB_HUAWEI}:/home/node/obsidian-kb/huawei:ro
       - ${OPENCLAW_OB_HUARUN}:/home/node/obsidian-kb/huarun:ro
